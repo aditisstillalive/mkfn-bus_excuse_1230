@@ -7,10 +7,11 @@
 import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
-// One sentence, spoken by the bus itself. Concrete detail: Gary and stop seven.
-// The turn ("and I kept driving") arrives before the sentence ends.
+// One sentence, spoken by the bus itself. Concrete detail: Gary pulled the
+// cord at stop seven. The turn ("so I never pulled over") lands inside the
+// single line, before it ends.
 const EXCUSE =
-  "I believed it was Gary's turn at stop seven, and I kept driving.";
+  "Gary pulled the cord at stop seven and I believed him, so I never pulled over.";
 
 function main() {
   const outDir = process.env.OUTPUT_DIR ?? "/output";
