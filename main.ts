@@ -7,11 +7,12 @@
 import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
-// One sentence, spoken by the bus itself. Concrete detail: mirror, phone,
-// stop nine. The turn ("you can catch the next one") is a direct judgement
-// of the rider and lands inside the single line, before it ends.
+// One sentence, spoken by the bus itself. Concrete detail: the bus's own
+// little blue dot on the rider's tracker app. The turn ("so goodbye") is a
+// petty judgement of the rider staring at the screen instead of looking up,
+// and lands inside the single line, before it ends.
 const EXCUSE =
-  "My mirror caught you waving a phone at stop nine, not a hand, so you can catch the next one.";
+  "My little blue dot pulled away while you stared at your tracker instead of looking up, so goodbye.";
 
 function main() {
   const outDir = process.env.OUTPUT_DIR ?? "/output";
