@@ -7,11 +7,11 @@
 import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
-// One sentence, spoken by the bus itself. Concrete detail: Gary pulled the
-// cord at stop seven. The turn ("so I never pulled over") lands inside the
-// single line, before it ends.
+// One sentence, spoken by the bus itself. Concrete detail: seat seventeen,
+// stop nine, an empty curb. The turn ("a hello, not a request to stop")
+// lands inside the single line, before it ends.
 const EXCUSE =
-  "Gary pulled the cord at stop seven and I believed him, so I never pulled over.";
+  "Seat seventeen stayed empty and my mirror showed an empty curb at stop nine, so I read your wave as a hello, not a request to stop.";
 
 function main() {
   const outDir = process.env.OUTPUT_DIR ?? "/output";
