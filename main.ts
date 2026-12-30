@@ -7,12 +7,12 @@
 import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
-// One sentence, spoken by the bus itself. Concrete detail: the bus's own
-// little blue dot on the rider's tracker app. The turn ("so goodbye") is a
-// petty judgement of the rider staring at the screen instead of looking up,
-// and lands inside the single line, before it ends.
+// One sentence, spoken by the bus itself. Concrete detail: the rider's
+// tracker app showing the bus's little blue dot glide past. The turn —
+// "undisturbed" — lands last as the excuse for not stopping: the bus kept
+// driving so the rider could keep watching without interruption.
 const EXCUSE =
-  "My little blue dot pulled away while you stared at your tracker instead of looking up, so goodbye.";
+  "I kept driving so you could watch my little blue dot glide past on the tracker undisturbed.";
 
 function main() {
   const outDir = process.env.OUTPUT_DIR ?? "/output";
