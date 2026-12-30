@@ -1,0 +1,21 @@
+// mkfn-bus_excuse_1230 — entrypoint for "Your Bus Drove Right Past Your Stop - One-Sentence Excuse"
+//
+// Writes the bus's own one-sentence excuse to /output/entry.txt.
+// The excuse speaks in the bus's own voice, with one concrete everyday detail,
+// a turn that lands inside the single line, and nothing else.
+
+import { writeFileSync, mkdirSync } from "node:fs";
+import { join } from "node:path";
+
+// One sentence, spoken by the bus itself. Concrete detail: Gary and stop seven.
+// The turn ("and I kept driving") arrives before the sentence ends.
+const EXCUSE =
+  "I believed it was Gary's turn at stop seven, and I kept driving.";
+
+function main() {
+  const outDir = process.env.OUTPUT_DIR ?? "/output";
+  mkdirSync(outDir, { recursive: true });
+  writeFileSync(join(outDir, "entry.txt"), EXCUSE, "utf8");
+}
+
+main();
